@@ -2,8 +2,9 @@
 
 ## Backend
 
-Obrigatório: Java, Spring Boot, API REST, banco relacional, JPA/Hibernate, ao menos uma consulta SQL nativa, Swagger/OpenAPI e testes unitários (JUnit 5) e de integração.
+Obrigatório: Java, Spring Boot, API REST, banco relacional, JPA/Hibernate, Swagger/OpenAPI e testes unitários (JUnit 5) e de integração.
 
+Utilize JPA/Hibernate para persistência e SQL nativo em consultas específicas, escolhendo onde seu uso faz sentido para a solução.
 Organize a aplicação seguindo o padrão MVC (Model-View-Controller), com separação entre modelo, apresentação e controle. Use outros padrões de projeto quando fizerem sentido.
 
 ## Frontend
