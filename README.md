@@ -11,7 +11,7 @@ Desenvolva uma aplicação para organizar eventos de alimentação da Sulwork. P
 
 ## Requisitos funcionais
 
-Veja as regras de eventos, participantes, contribuições, cobertura e feature livre:
+Veja as regras de eventos, participantes, contribuições, acesso e escolha de implementação:
 
 [Requisitos funcionais](docs/requisitos-funcionais.md)
 

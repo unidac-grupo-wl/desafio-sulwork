@@ -4,11 +4,11 @@
 
 Obrigatório: Java, Spring Boot, API REST, banco relacional, JPA/Hibernate, ao menos uma consulta SQL nativa, Swagger/OpenAPI e testes unitários (JUnit 5) e de integração.
 
-Use padrões de projeto quando fizerem sentido.
+Organize a aplicação seguindo o padrão MVC (Model-View-Controller), com separação entre modelo, apresentação e controle. Use outros padrões de projeto quando fizerem sentido.
 
 ## Frontend
 
-Linguagem e framework livres. A interface deve permitir gerenciar eventos, participantes, categorias, itens e contribuições, além de mostrar a cobertura, restrições alimentares e alérgenos.
+Linguagem e framework livres. A interface deve permitir cadastro e login, gerenciar eventos, participantes, categorias, itens e contribuições conforme as permissões do usuário, além de mostrar as restrições alimentares dos participantes.
 
 ## Execução e testes
 

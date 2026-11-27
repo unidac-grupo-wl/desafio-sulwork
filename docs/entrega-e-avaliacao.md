@@ -2,15 +2,17 @@
 
 ## Decisões
 
-Algumas regras são intencionalmente abertas. Identifique as ambiguidades, escolha uma abordagem coerente, implemente-a e registre as decisões e premissas no README.
+Algumas regras são intencionalmente abertas. Identifique as ambiguidades, escolha uma abordagem coerente e implemente-a. Esteja preparado para explicar suas decisões.
 
 ## Uso de IA
 
-IA é permitida e não reduz a avaliação. O candidato é responsável pelo código e deve explicar suas decisões. No README, informe as ferramentas usadas, em quais etapas ajudaram, uma sugestão aceita e outra alterada ou rejeitada, e onde foi necessário maior julgamento próprio. Não é preciso anexar conversas ou prompts.
+O uso de IA é permitido. Informe brevemente quais ferramentas utilizou e em quais atividades. A responsabilidade pela solução e pela explicação das decisões é do candidato.
 
 ## README da aplicação
 
-Inclua descrição, arquitetura, tecnologias, instruções de execução e testes, decisões e premissas, ambiguidades, cálculo da cobertura, feature livre e uso de IA.
+Escreva um README breve, com instruções para executar a aplicação e os testes, links de acesso e informações necessárias para avaliar a entrega.
+
+Escolha até três decisões que considera relevantes e explique suas razões. Considere as transições de status, a interação com o prazo e a necessidade que escolheu atender, reunindo as explicações nesse mesmo limite. Priorize escolhas específicas da sua solução; não é necessário descrever cada camada, dependência ou funcionalidade.
 
 ## Entrega
 
@@ -23,5 +25,7 @@ Organize o trabalho em commits pequenos, cada um focado em uma funcionalidade ou
 ## Avaliação
 
 Serão avaliados funcionamento, domínio, código, regras e validações, testes, API, experiência de uso, dados, documentação, decisões, tratamento de ambiguidades e clareza das decisões e organização do histórico de desenvolvimento.
+
+A documentação será avaliada pela clareza e utilidade, não pela extensão.
 
 

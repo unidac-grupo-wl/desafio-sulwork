@@ -4,30 +4,32 @@
 
 A aplicação deve permitir criar e organizar eventos de alimentação. Cada evento deve ter nome, descrição, tipo, data e horário, prazo para alterações e status.
 
-Status mínimos: `RASCUNHO`, `ABERTO`, `ENCERRADO`, `REALIZADO` e `CANCELADO`. As ações permitidas devem respeitar o status; eventos encerrados ou realizados não aceitam contribuições. Defina e documente as transições entre status.
+Status mínimos: `RASCUNHO`, `ABERTO`, `ENCERRADO`, `REALIZADO` e `CANCELADO`. As ações permitidas devem respeitar o status; eventos encerrados ou realizados não aceitam contribuições. Defina as transições entre status.
 
 ## Participantes
 
-Colaboradores podem participar de vários eventos, mas não mais de uma vez no mesmo evento. O cadastro deve incluir nome, CPF válido com 11 dígitos e restrições alimentares.
+Cada usuário representa um colaborador e participa dos eventos com seu próprio cadastro. Colaboradores podem participar de vários eventos, mas não mais de uma vez no mesmo evento. O cadastro deve incluir nome, CPF válido com 11 dígitos e permitir informar restrições alimentares.
 
 ## Categorias e itens
 
-Eventos podem organizar itens por categoria e definir metas por categoria. Cada item deve informar nome, categoria, quantidade necessária, se é obrigatório ou opcional e seus alérgenos.
+Eventos podem organizar itens por categoria. Cada item deve informar nome, categoria e quantidade necessária.
 
 ## Contribuições e prazo
 
 Participantes podem incluir, alterar ou remover contribuições até o prazo definido para o evento. Cada contribuição associa participante, item e quantidade. Mais de uma pessoa pode contribuir com o mesmo item, mas a soma não pode ultrapassar a quantidade necessária. Após o prazo ou o encerramento do evento, alterações não são permitidas.
 
-Defina um comportamento consistente para a interação entre prazo e status do evento e documente a decisão.
+Defina um comportamento consistente para a interação entre prazo e status do evento.
 
-## Restrições alimentares e alérgenos
+## Restrições alimentares
 
-Apresente as restrições dos participantes e os alérgenos dos itens de forma útil. A estratégia para relacionar essas informações e seus efeitos na experiência fica a critério do candidato e deve ser documentada.
+O cadastro do participante deve permitir informar restrições alimentares. Essas informações devem estar disponíveis para consulta na lista de participantes do evento.
 
-## Cobertura
+## Acesso e permissões
 
-Apresente quanto das necessidades do evento foi atendido. A fórmula não é prescrita: considere quantidades necessárias e contribuídas, metas por categoria e itens obrigatórios ou opcionais. Implemente uma estratégia coerente e explique-a no README da solução.
+A aplicação deve permitir cadastro e login de usuários. O usuário que cria um evento é seu organizador e pode gerenciar seus dados, itens e status. Usuários autenticados podem participar de eventos e gerenciar suas próprias contribuições, respeitando os prazos e as regras do evento. As permissões devem ser validadas no backend.
 
-## Feature livre
+## Escolha de implementação
 
-Implemente uma funcionalidade adicional útil ao sistema. Explique no README o problema que ela resolve, como funciona e as principais decisões tomadas. A funcionalidade pode ser pequena; avaliaremos a coerência e a qualidade da implementação.
+Identifique uma necessidade do sistema não detalhada neste enunciado e implemente uma solução pequena e útil para ela. Pode ser um comportamento, uma regra ou uma funcionalidade.
+
+Quando uma alteração afetar dados ou compromissos já registrados, como cancelamentos, exclusões ou mudanças de quantidade, defina um comportamento consistente e esteja preparado para explicá-lo.
